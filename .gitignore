@@ -1,0 +1,7 @@
+# секреты
+backend/.env
+**/.env.local
+# зависимости и артефакты
+backend/node_modules/
+backend/data/
+backend/logs/
